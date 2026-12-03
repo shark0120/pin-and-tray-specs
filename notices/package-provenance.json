@@ -1,0 +1,44 @@
+[
+  {
+    "file": "Packages/AiPreviewAgentInspect.lspkg",
+    "sha256": "d0ca060a37df3a8d20db9a177c9c38d63c94d140cb271e2928a15f11a4424681",
+    "upstream": "AI Music Gen/Packages/AiPreviewAgentInspect.lspkg"
+  },
+  {
+    "file": "Packages/AiPreviewAgentInteract.lspkg",
+    "sha256": "70ff243c5a47dec22aa555e32aec51688c69c940d73fe9f753c67c53265b2e75",
+    "upstream": "AI Music Gen/Packages/AiPreviewAgentInteract.lspkg"
+  },
+  {
+    "file": "Packages/Bitmoji 3D.lsc",
+    "sha256": "bb34ce0cd8a43581b463dd97a770b94e82ccc4fa660869c85cf56cc5dd754000",
+    "upstream": "Sync Kit Air Hockey/Packages/Bitmoji 3D.lsc",
+    "sourceNote": "Canonical upstream package for clean checkout, verified against the published Git LFS OID."
+  },
+  {
+    "file": "Packages/Icons.lspkg",
+    "sha256": "189e5409a076f83fc446ffbdca36942567085248655235d3f1aa6adc91e17d54",
+    "upstream": "Base Template/Packages/Icons.lspkg"
+  },
+  {
+    "file": "Packages/InteractionKit.lspkg",
+    "sha256": "e7e0e679a4246e6594552ba09c6d45b3f1db90b339d97b55e204e095c8212544",
+    "upstream": "Base Template/Packages/InteractionKit.lspkg"
+  },
+  {
+    "file": "Packages/Leaf.lspkg",
+    "sha256": "612cc146a2511ed92c08f38837bc1fff20fc0a271380b25f7abd59f9ba7e0eb0",
+    "upstream": "AI Music Gen/Packages/Leaf.lspkg",
+    "sourceNote": "Canonical upstream package for clean checkout, verified against the published Git LFS OID."
+  },
+  {
+    "file": "Packages/Motion.lspkg",
+    "sha256": "d0e6ed058b28fb598595c60f5a492ff0e3caa4955193ee7ac19962e838cf5227",
+    "upstream": "Base Template/Packages/Motion.lspkg"
+  },
+  {
+    "file": "Packages/UIKit.lspkg",
+    "sha256": "e7c5334c6349dd2746b949e6ce7e2a99ec577ab8421df5873f83a29d37bb0c9f",
+    "upstream": "Base Template/Packages/UIKit.lspkg"
+  }
+]

@@ -1,0 +1,332 @@
+[
+  {
+    "stage": "before",
+    "s": 37.343,
+    "camera": [
+      {
+        "cameraPose": {
+          "position": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "rotation": {
+            "x": 348,
+            "y": 0,
+            "z": 0
+          }
+        },
+        "message": "Current camera pose"
+      }
+    ],
+    "pins": [
+      {
+        "_metadata": {
+          "executionTimeMs": 71,
+          "previewName": "Preview 1"
+        },
+        "data": {
+          "sceneObjects": {
+            "matches": [
+              {
+                "summary": {
+                  "childCount": 1,
+                  "componentTypes": [
+                    "ScriptComponent",
+                    "PinTray"
+                  ],
+                  "enabled": true,
+                  "name": "Pin & Tray",
+                  "parentName": null,
+                  "parentUniqueId": null,
+                  "uniqueId": "3288398213268982975:-8900418724526720854"
+                },
+                "transform": {
+                  "worldPosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  }
+                }
+              },
+              {
+                "summary": {
+                  "childCount": 2,
+                  "componentTypes": [],
+                  "enabled": true,
+                  "name": "Pin 1",
+                  "parentName": "Workshop bench",
+                  "parentUniqueId": "1989767636844060852:3343449614691662298",
+                  "uniqueId": "1989767636844060852:3343449614691695872"
+                },
+                "transform": {
+                  "worldPosition": {
+                    "x": -14.137429237365723,
+                    "y": -24.799999237060547,
+                    "z": -91.77754974365234
+                  }
+                }
+              },
+              {
+                "summary": {
+                  "childCount": 2,
+                  "componentTypes": [],
+                  "enabled": true,
+                  "name": "Pin 2",
+                  "parentName": "Workshop bench",
+                  "parentUniqueId": "1989767636844060852:3343449614691662298",
+                  "uniqueId": "1989767636844060852:3343449614691695906"
+                },
+                "transform": {
+                  "worldPosition": {
+                    "x": 0.6489847302436829,
+                    "y": -24.799997329711914,
+                    "z": -82.84562683105469
+                  }
+                }
+              },
+              {
+                "summary": {
+                  "childCount": 2,
+                  "componentTypes": [],
+                  "enabled": true,
+                  "name": "Pin 3",
+                  "parentName": "Workshop bench",
+                  "parentUniqueId": "1989767636844060852:3343449614691662298",
+                  "uniqueId": "1989767636844060852:3343449614691695940"
+                },
+                "transform": {
+                  "worldPosition": {
+                    "x": 15.143774032592773,
+                    "y": -24.799999237060547,
+                    "z": -96.95931243896484
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "stage": "right",
+    "s": 38.031,
+    "camera": [
+      {
+        "cameraPose": {
+          "position": {
+            "x": 9,
+            "y": 0,
+            "z": 0
+          },
+          "rotation": {
+            "x": 348,
+            "y": 0,
+            "z": 0
+          }
+        },
+        "message": "Current camera pose"
+      }
+    ],
+    "pins": [
+      {
+        "_metadata": {
+          "executionTimeMs": 70,
+          "previewName": "Preview 1"
+        },
+        "data": {
+          "sceneObjects": {
+            "matches": [
+              {
+                "summary": {
+                  "childCount": 1,
+                  "componentTypes": [
+                    "ScriptComponent",
+                    "PinTray"
+                  ],
+                  "enabled": true,
+                  "name": "Pin & Tray",
+                  "parentName": null,
+                  "parentUniqueId": null,
+                  "uniqueId": "3288398213268982975:-8900418724526720854"
+                },
+                "transform": {
+                  "worldPosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  }
+                }
+              },
+              {
+                "summary": {
+                  "childCount": 2,
+                  "componentTypes": [],
+                  "enabled": true,
+                  "name": "Pin 1",
+                  "parentName": "Workshop bench",
+                  "parentUniqueId": "1989767636844060852:3343449614691662298",
+                  "uniqueId": "1989767636844060852:3343449614691695872"
+                },
+                "transform": {
+                  "worldPosition": {
+                    "x": -14.137429237365723,
+                    "y": -24.799999237060547,
+                    "z": -91.77754974365234
+                  }
+                }
+              },
+              {
+                "summary": {
+                  "childCount": 2,
+                  "componentTypes": [],
+                  "enabled": true,
+                  "name": "Pin 2",
+                  "parentName": "Workshop bench",
+                  "parentUniqueId": "1989767636844060852:3343449614691662298",
+                  "uniqueId": "1989767636844060852:3343449614691695906"
+                },
+                "transform": {
+                  "worldPosition": {
+                    "x": 0.6489847302436829,
+                    "y": -24.799997329711914,
+                    "z": -82.84562683105469
+                  }
+                }
+              },
+              {
+                "summary": {
+                  "childCount": 2,
+                  "componentTypes": [],
+                  "enabled": true,
+                  "name": "Pin 3",
+                  "parentName": "Workshop bench",
+                  "parentUniqueId": "1989767636844060852:3343449614691662298",
+                  "uniqueId": "1989767636844060852:3343449614691695940"
+                },
+                "transform": {
+                  "worldPosition": {
+                    "x": 15.143774032592773,
+                    "y": -24.799999237060547,
+                    "z": -96.95931243896484
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "stage": "left",
+    "s": 40.703,
+    "camera": [
+      {
+        "cameraPose": {
+          "position": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "rotation": {
+            "x": 348,
+            "y": 0,
+            "z": 0
+          }
+        },
+        "message": "Current camera pose"
+      }
+    ],
+    "pins": [
+      {
+        "_metadata": {
+          "executionTimeMs": 71,
+          "previewName": "Preview 1"
+        },
+        "data": {
+          "sceneObjects": {
+            "matches": [
+              {
+                "summary": {
+                  "childCount": 1,
+                  "componentTypes": [
+                    "ScriptComponent",
+                    "PinTray"
+                  ],
+                  "enabled": true,
+                  "name": "Pin & Tray",
+                  "parentName": null,
+                  "parentUniqueId": null,
+                  "uniqueId": "3288398213268982975:-8900418724526720854"
+                },
+                "transform": {
+                  "worldPosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  }
+                }
+              },
+              {
+                "summary": {
+                  "childCount": 2,
+                  "componentTypes": [],
+                  "enabled": true,
+                  "name": "Pin 1",
+                  "parentName": "Workshop bench",
+                  "parentUniqueId": "1989767636844060852:3343449614691662298",
+                  "uniqueId": "1989767636844060852:3343449614691695872"
+                },
+                "transform": {
+                  "worldPosition": {
+                    "x": -14.137429237365723,
+                    "y": -24.799999237060547,
+                    "z": -91.77754974365234
+                  }
+                }
+              },
+              {
+                "summary": {
+                  "childCount": 2,
+                  "componentTypes": [],
+                  "enabled": true,
+                  "name": "Pin 2",
+                  "parentName": "Workshop bench",
+                  "parentUniqueId": "1989767636844060852:3343449614691662298",
+                  "uniqueId": "1989767636844060852:3343449614691695906"
+                },
+                "transform": {
+                  "worldPosition": {
+                    "x": 0.6489847302436829,
+                    "y": -24.799997329711914,
+                    "z": -82.84562683105469
+                  }
+                }
+              },
+              {
+                "summary": {
+                  "childCount": 2,
+                  "componentTypes": [],
+                  "enabled": true,
+                  "name": "Pin 3",
+                  "parentName": "Workshop bench",
+                  "parentUniqueId": "1989767636844060852:3343449614691662298",
+                  "uniqueId": "1989767636844060852:3343449614691695940"
+                },
+                "transform": {
+                  "worldPosition": {
+                    "x": 15.143774032592773,
+                    "y": -24.799999237060547,
+                    "z": -96.95931243896484
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+]

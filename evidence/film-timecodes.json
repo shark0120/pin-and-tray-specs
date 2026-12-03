@@ -1,0 +1,51 @@
+{
+  "environment": "Lens Studio native Preview 1 / desktop simulated input, not glasses",
+  "fps": 15,
+  "duration": 33.266666666666666,
+  "events": [
+    {
+      "seconds": 4.52,
+      "action": "wing"
+    },
+    {
+      "seconds": 7.1,
+      "action": "repeat"
+    },
+    {
+      "seconds": 9.73,
+      "action": "key"
+    },
+    {
+      "seconds": 12.34,
+      "action": "gear"
+    },
+    {
+      "seconds": 14.45,
+      "action": "right"
+    },
+    {
+      "seconds": 16.54,
+      "action": "left"
+    },
+    {
+      "seconds": 19.2,
+      "action": "take gear"
+    },
+    {
+      "seconds": 21.85,
+      "action": "undo"
+    },
+    {
+      "seconds": 24.51,
+      "action": "take gear again"
+    },
+    {
+      "seconds": 27.15,
+      "action": "take key"
+    },
+    {
+      "seconds": 29.77,
+      "action": "take wing"
+    }
+  ]
+}
