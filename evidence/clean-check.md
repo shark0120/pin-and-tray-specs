@@ -1,0 +1,6 @@
+# First-open review of the submitted source
+1. Local no-local clone of commit 5fb950236e5b61e37ac28fa6a3a235ee0fd45a13 into a separate folder. Both Node tests passed there.
+2. Launched the clone's .esproj in a separate installed Lens Studio 5.25.1.26112106 process. **Update and Open** updates the official Bitmoji 3D package for this editor version in the checkout. No need to duplicate the project or copy a device signing key.
+3. Original editor installation, global caches and SDK were left intact. This is a first import of that checkout, not proof of an offline or cache-free installation.
+4. The clone logged “Mark part 1 []” in Preview 1 and rendered its three parts ([actual panel](clean-preview-panel.png)). The narrow first-open panel is expandable for filming. LEAF on this clone succeeded: pin-tray-opening-and-memory / target preview. The first run timed out while the editor was loading; the rerun after import, using the ordinary scenario parameter __leaf__timeout_secs as the string "15", succeeded.
+5. On-device testing was not performed. Editor packages can be reserialized on open; keep the published source commit for a byte-exact baseline.
