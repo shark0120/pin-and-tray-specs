@@ -3,8 +3,10 @@ A spatial parts tray for model makers. Pin the spots where three parts rest, the
 
 **[Watch the 33-second native demo](submission/Pin-and-Tray-demo.mp4)** · **[Open the Lens Studio project](Pin%20and%20Tray.esproj)** · **[Read the pre-build design brief](devpost/design-brief.md)**
 
+[Public YouTube film](https://www.youtube.com/watch?v=yjtgSvTMDFc) · [Submitted Devpost project](https://devpost.com/software/pin-tray)
+
 ### Try the workbench
-1. Download the repository ZIP, extract it, then open **Pin and Tray.esproj** in Lens Studio 5.25.1. Select **SPECS** Preview. Expand the Preview panel for easier reading.
+1. Download the repository ZIP, extract it, then open **Pin and Tray.esproj** in Lens Studio 5.25.1. If prompted about Bitmoji 3D.lsc, choose **Update and Open**. Select **SPECS** Preview. Expand the Preview panel for easier reading.
 2. At **Mark part 1**, click the mat beside the wing. Click by the key, then by the gear. You can choose other spots. Keep marks at least **8 cm** apart. A rejected mark does not use a number or create an Undo step.
 3. Click flag **3**. Click **Undo**; flag 3 returns to its saved spot. Click **3 → 2 → 1**. A small assembled bird confirms the tray is complete.
 4. Click **New tray** to start another job. Undo is still available, including immediately after New tray. Resetting the Lens clears the session.
